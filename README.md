@@ -44,7 +44,7 @@ Swagger UI: `http://localhost:8081/swagger-ui.html` · H2 console: `http://local
 
 ## 🙏 Acknowledgements
 
-Built and maintained by **Rahul**. The initial version was developed with Team 4 (Batch 13) during the Infosys Virtual Internship 6.0; this repository continues that work.
+Built and maintained by **Rahul**.This repository continues that work.
 
 ## 📄 License
 
